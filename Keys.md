@@ -1,10 +1,10 @@
-| Pull request                                                        | Internally approved | Externally approved |
-|---------------------------------------------------------------------|---------------------|---------------------|
-| https://github.com/OS2Forms/os2forms/pull/101                       | yes                 |                     |
-| https://github.com/OS2Forms/os2forms_get_organized/pull/14          | yes                 |                     |
-| https://github.com/OS2web/os2web_datalookup/pull/13                 | yes                 |                     |
-| https://github.com/itk-dev/os2forms_fasit/pull/7                    | yes                 |                     |
-| https://github.com/itk-dev/os2forms_nemlogin_openid_connect/pull/19 | yes                 |                     |
+| Pull request                                                        | Internally approved | Externally approved | Release version |
+|---------------------------------------------------------------------|---------------------|---------------------|-----------------|
+| https://github.com/OS2Forms/os2forms/pull/101                       | yes                 |                     |           4.0.0 |
+| https://github.com/OS2Forms/os2forms_get_organized/pull/14          | yes                 |                     |                 |
+| https://github.com/OS2web/os2web_datalookup/pull/13                 | yes                 |                     |                 |
+| https://github.com/itk-dev/os2forms_fasit/pull/7                    | yes                 |                     |                 |
+| https://github.com/itk-dev/os2forms_nemlogin_openid_connect/pull/19 | yes                 |                     |                 |
 
 
 ```mermaid
