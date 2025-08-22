@@ -3,6 +3,16 @@ actions i MeMo bruger absolutte `https`-url'er, dvs. de skal starte med `https:/
 
 ## Hvad skal testes?
 
+### Filnavne
+
+Der er kommet [nye regler for hvilke tegn der må bruges i
+filnavne](https://digitaliser.dk/digital-post/nyhedsarkiv/2024/nov/oeget-validering-i-digital-post). Hvis man i
+“Attachment PDF”-elementets filnavn bruger tegn _der ikke er gyldige_, fx `<`, så erstattes de automatisk af `-`.
+
+1. Test at digital post afsendes og kommer frem selvom man bruger ugyldige tegn i “Filnavn“-feltet (fx `hat<og>briller.pdf`).
+
+### Url'er i actions i Digital post-handler
+
 1. Test at man får en fejlbesked hvis indsætter en url der _ikke_ bruger `https`, fx `http://eksempel.dk`, som
    actions-url i Digital post-handleren.
     1. Opret en formular med digital post-handler og tilføj en action. Test med både `https` og ikke-`https` i
