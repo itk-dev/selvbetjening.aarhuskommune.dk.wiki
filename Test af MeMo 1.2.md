@@ -1,0 +1,13 @@
+I forbindelse med opgraderingen til [MeMo 1.2](https://digitaliser.dk/digital-post/vejledninger/memo) kræves at alle actions i MeMo bruger absolutte `https`-url'er, dvs. de skal starte med `https://…`.
+
+## Hvad skal testes?
+
+1. Test at man ikke kan bruge en url der _ikke_ bruger `https`, fx `http://eksempel.dk`, som actions-url i Digital post-handleren.
+  1. Opret en formular med digital post-handler og tilføj en action. Tjek at digital post afsendes og modtages som forventet (`1705880000` og `2611740000` kan bruges som modtager-cpr-numre). 
+2. Hvis man bruger et token (`[…]`) som action-url eller del af url'en, fx `[site:url]/my-page`, skal man sikre sig at den endelige url der genereres når alle tokens erstattes med faktiske værdier også starter med `https://`.
+  1. Test at der gives en advarsel om at man skal sikre dette når man gemmer actions der bruger tokens i url'en. **Bemærk** at det er ikke muligt at se den endelige url før digital post afsendes efter at en formular er udfyldt og indsendt
+  2. Opret en formular med digital post-handler og tilføj en action hvis url indeholder et eller flere tokens der _ikke resulterer_ i en `https`-url. Udfyld formularen og tjek at der efter (forsøg på) afsendelse af digital post ses en fejlbesked i loggen a la “URL … for action … must use the https</code> scheme”
+  3. Opret en formular med digital post-handler og tilføj en action hvis url indeholder et eller flere tokens der resulterer i en `https`-url. Udfyld formularen og tjek at digital post afsendes (og når frem til modtageren)
+
+   
+
