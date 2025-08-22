@@ -1,5 +1,5 @@
 I forbindelse med opgraderingen til [MeMo 1.2](https://digitaliser.dk/digital-post/vejledninger/memo) kræves at alle
-actions i MeMo bruger absolutte `https`-url'er, dvs. de skal starte med `https://…`.
+actions i MeMo bruger absolutte `https`-url'er, dvs. de skal starte med `https://…`. Derudover er der kommet nye regler for hvilke tegn der må bruges i filnavne.
 
 ## Hvad skal testes?
 
