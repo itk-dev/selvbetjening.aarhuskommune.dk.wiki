@@ -3,6 +3,8 @@ actions i MeMo bruger absolutte `https`-url'er, dvs. de skal starte med `https:/
 
 ## Hvad skal testes?
 
+Se [Test af digital post](Test-af-digital-post) for detaljer om test af digital post.
+
 ### Filnavne
 
 Der er kommet [nye regler for hvilke tegn der må bruges i
